@@ -7,7 +7,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: unzip -o bukva-mod.zip
       - uses: actions/setup-java@v4
-        with: { distribution: temurin, java-version: 21 }
+        with: { distribution: temurin, java-version: 25 }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: 9.8.2 }
       - run: gradle build
